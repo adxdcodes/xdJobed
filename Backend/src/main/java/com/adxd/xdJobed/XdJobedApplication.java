@@ -1,4 +1,4 @@
-package com.example.xdJobed;
+package com.adxd.xdJobed;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
