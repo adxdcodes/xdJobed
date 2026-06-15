@@ -48,7 +48,7 @@ export default function AuthPage() {
     <div className="min-h-screen flex bg-slate-950">
       {/* ── Left brand panel ── */}
       <div className="hidden lg:flex flex-col w-[480px] flex-shrink-0
-        bg-slate-900 border-r border-slate-800 px-12 py-10 relative overflow-hidden">
+        auth-panel bg-slate-900 border-r border-slate-800 px-12 py-10 relative overflow-hidden">
         {/* Grid pattern */}
         <div className="absolute inset-0 opacity-[0.03]"
           style={{ backgroundImage: 'linear-gradient(rgba(255,255,255,.5) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.5) 1px,transparent 1px)', backgroundSize: '32px 32px' }} />
@@ -92,7 +92,7 @@ export default function AuthPage() {
       </div>
 
       {/* ── Right form panel ── */}
-      <div className="flex-1 flex flex-col justify-center items-center px-6 py-12 relative">
+      <div className="auth-right-panel flex-1 flex flex-col justify-center items-center px-6 py-12 relative">
         {/* Subtle glow */}
         <div className="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2
           w-96 h-96 bg-indigo-600/5 rounded-full blur-3xl pointer-events-none" />

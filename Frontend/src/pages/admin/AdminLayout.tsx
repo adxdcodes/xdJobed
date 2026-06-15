@@ -42,7 +42,7 @@ export default function AdminLayout() {
     exact ? pathname === to : pathname.startsWith(to)
 
   return (
-    <div className="min-h-screen bg-slate-950 flex">
+    <div className="min-h-screen bg-slate-950 flex" data-theme="dark">
       {/* ── Sidebar ──────────────────────────────────── */}
       <>
         {/* Mobile overlay */}

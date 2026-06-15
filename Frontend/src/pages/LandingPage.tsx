@@ -73,7 +73,7 @@ export default function LandingPage() {
       <Navbar />
 
       {/* ── HERO — fade-up on load (not scroll) ── */}
-      <section className="relative overflow-hidden pt-28 pb-24 px-4 noise">
+      <section className="hero-section relative overflow-hidden pt-28 pb-24 px-4 noise">
         <div className="absolute inset-0 pointer-events-none overflow-hidden">
           <div className="absolute -top-32 left-1/2 -translate-x-1/2 w-[800px] h-[500px]
             bg-gradient-radial from-indigo-600/20 via-violet-600/10 to-transparent rounded-full blur-3xl" />

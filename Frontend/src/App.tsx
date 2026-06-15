@@ -1,9 +1,10 @@
 import { Routes, Route, Navigate, useLocation } from 'react-router-dom'
 
 // Providers & wrappers
-import { ToastProvider } from './hooks/useToast'
-import ToastContainer   from './components/ui/ToastContainer'
-import PageTransition   from './components/layout/PageTransition'
+import { ToastProvider }  from './hooks/useToast'
+import { ThemeProvider }  from './hooks/useTheme'
+import ToastContainer     from './components/ui/ToastContainer'
+import PageTransition     from './components/layout/PageTransition'
 
 // Public / student pages
 import LandingPage    from './pages/LandingPage'
@@ -57,9 +58,11 @@ function AnimatedRoutes() {
 
 export default function App() {
   return (
-    <ToastProvider>
-      <AnimatedRoutes />
-      <ToastContainer />
-    </ToastProvider>
+    <ThemeProvider>
+      <ToastProvider>
+        <AnimatedRoutes />
+        <ToastContainer />
+      </ToastProvider>
+    </ThemeProvider>
   )
 }
